@@ -1,0 +1,174 @@
+{
+  "tenants": {
+    "047378bd-a774-4da5-a007-a2a384acd99d": {
+      "id": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "name": "SaasTenant1",
+      "domain": "Domain1",
+      "plan": "free",
+      "slug": "saastenant1",
+      "metadata": {},
+      "createdAt": "2025-09-17T23:59:06.913Z",
+      "updatedAt": "2025-09-17T23:59:06.913Z"
+    },
+    "a7c33e2b-0b3b-4f17-b60d-cda53c836859": {
+      "id": "a7c33e2b-0b3b-4f17-b60d-cda53c836859",
+      "name": "SaaSTenant2",
+      "domain": "",
+      "plan": "free",
+      "slug": "saastenant2",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:04:00.551Z",
+      "updatedAt": "2025-09-18T00:04:00.551Z"
+    }
+  },
+  "users": {
+    "5414e586-5b94-40df-af1b-add19e889b4f": {
+      "id": "5414e586-5b94-40df-af1b-add19e889b4f",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "name": "PropertyManager",
+      "email": "propMan@email.com",
+      "role": "member",
+      "title": "",
+      "phone": "",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:03:08.791Z",
+      "updatedAt": "2025-09-18T00:03:08.791Z"
+    },
+    "1c67e8ee-c7b3-4dda-8f5f-7603c3e439b8": {
+      "id": "1c67e8ee-c7b3-4dda-8f5f-7603c3e439b8",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "name": "PropMan2",
+      "email": "propman2@email.com",
+      "role": "member",
+      "title": "",
+      "phone": "",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:05:26.417Z",
+      "updatedAt": "2025-09-18T00:05:26.417Z"
+    }
+  },
+  "contacts": {
+    "371f5e21-2123-4eee-8861-93afdb5607ec": {
+      "id": "371f5e21-2123-4eee-8861-93afdb5607ec",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "firstName": "Mary",
+      "lastName": "Joe",
+      "email": "maryjoe@email.com",
+      "phone": "555-555-5555",
+      "status": "applicant",
+      "approvalStatus": "approved",
+      "companyId": "43e6a968-468c-4e0b-80d5-a6fd2dd32842",
+      "ownerId": "5414e586-5b94-40df-af1b-add19e889b4f",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:05:04.159Z",
+      "updatedAt": "2025-09-18T00:05:04.159Z"
+    },
+    "3f90e84c-2b58-4b1d-b3b1-0de177564be4": {
+      "id": "3f90e84c-2b58-4b1d-b3b1-0de177564be4",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "email@email.com",
+      "phone": "555-555-5555",
+      "status": "prospect",
+      "approvalStatus": "approved",
+      "companyId": "43e6a968-468c-4e0b-80d5-a6fd2dd32842",
+      "ownerId": "5414e586-5b94-40df-af1b-add19e889b4f",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:11:32.688Z",
+      "updatedAt": "2025-09-18T01:30:57.549Z"
+    },
+    "52a43d96-ba7a-4afb-a23a-578342585cfc": {
+      "id": "52a43d96-ba7a-4afb-a23a-578342585cfc",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "firstName": "firstname01",
+      "lastName": "lastName01",
+      "email": "email@email.com",
+      "phone": "555-555-5555",
+      "status": "applicant",
+      "approvalStatus": "unapproved",
+      "companyId": "43e6a968-468c-4e0b-80d5-a6fd2dd32842",
+      "ownerId": "5414e586-5b94-40df-af1b-add19e889b4f",
+      "metadata": {},
+      "createdAt": "2025-09-18T01:33:23.839Z",
+      "updatedAt": "2025-09-18T02:15:58.090Z"
+    }
+  },
+  "companies": {
+    "43e6a968-468c-4e0b-80d5-a6fd2dd32842": {
+      "id": "43e6a968-468c-4e0b-80d5-a6fd2dd32842",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "name": "211 East Cambourne St.",
+      "address": "211 East Cambourne St.",
+      "city": "Ferndale",
+      "state": "MI",
+      "ownerId": "",
+      "units": "12",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:01:32.569Z",
+      "updatedAt": "2025-09-18T00:01:32.569Z"
+    },
+    "d6fb0c72-f381-453d-98c4-bcb96ef7df6a": {
+      "id": "d6fb0c72-f381-453d-98c4-bcb96ef7df6a",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "name": "54930 Chippewa Ct",
+      "address": "54930 Chippewa Ct",
+      "city": "Shelby Township",
+      "state": "MI",
+      "ownerId": "",
+      "units": "8",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:01:41.745Z",
+      "updatedAt": "2025-09-18T00:01:41.745Z"
+    }
+  },
+  "deals": {
+    "8358e031-4e14-4037-a212-4671fc7c970f": {
+      "id": "8358e031-4e14-4037-a212-4671fc7c970f",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "name": "Lease02",
+      "value": 2250,
+      "stage": "lease signed",
+      "status": "active",
+      "closeDate": "2025-10-01",
+      "companyId": "d6fb0c72-f381-453d-98c4-bcb96ef7df6a",
+      "contactId": "371f5e21-2123-4eee-8861-93afdb5607ec",
+      "ownerId": "5414e586-5b94-40df-af1b-add19e889b4f",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:07:28.888Z",
+      "updatedAt": "2025-09-18T02:16:16.183Z"
+    },
+    "27cbfdae-8e0c-4ece-a942-64f401f09c03": {
+      "id": "27cbfdae-8e0c-4ece-a942-64f401f09c03",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "name": "Lease01",
+      "value": 1500,
+      "stage": "screening",
+      "status": "leased",
+      "closeDate": "",
+      "companyId": "43e6a968-468c-4e0b-80d5-a6fd2dd32842",
+      "contactId": "3f90e84c-2b58-4b1d-b3b1-0de177564be4",
+      "ownerId": "1c67e8ee-c7b3-4dda-8f5f-7603c3e439b8",
+      "metadata": {},
+      "createdAt": "2025-09-18T02:16:46.601Z",
+      "updatedAt": "2025-09-18T02:16:59.374Z"
+    }
+  },
+  "activities": {
+    "a8b366ca-2f6d-4289-91b8-2e59f4880da8": {
+      "id": "a8b366ca-2f6d-4289-91b8-2e59f4880da8",
+      "tenantId": "047378bd-a774-4da5-a007-a2a384acd99d",
+      "type": "task",
+      "subject": "Washing Machine",
+      "note": "Mary Joe called about the washing machine. Please, follow up with her by 9/19. ",
+      "dueDate": "2025-09-19T20:05",
+      "completed": false,
+      "contactId": "371f5e21-2123-4eee-8861-93afdb5607ec",
+      "companyId": "d6fb0c72-f381-453d-98c4-bcb96ef7df6a",
+      "ownerId": "",
+      "metadata": {},
+      "createdAt": "2025-09-18T00:06:14.888Z",
+      "updatedAt": "2025-09-18T00:07:50.683Z"
+    }
+  }
+}

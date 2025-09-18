@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landlord CRM</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar__brand">Landlord CRM</div>
+        <nav class="sidebar__nav">
+          <button data-route="dashboard" class="nav-link active">Dashboard</button>
+          <button data-route="contacts" class="nav-link">Customers</button>
+          <button data-route="companies" class="nav-link">Properties</button>
+          <button data-route="deals" class="nav-link">Leases</button>
+          <button data-route="activities" class="nav-link">Tasks</button>
+          <button data-route="settings" class="nav-link">Settings</button>
+        </nav>
+      </aside>
+      <main class="content">
+        <header class="topbar">
+          <div>
+            <h1 id="view-title">Dashboard</h1>
+            <p class="topbar__subtitle">Manage your properties, customers, and leases.</p>
+          </div>
+          <div class="topbar__controls">
+            <label class="field">
+              <span class="field__label">User</span>
+              <select id="tenant-select" class="field__input"></select>
+            </label>
+            <button id="create-tenant-btn" class="button">New user</button>
+          </div>
+        </header>
+        <section id="content" class="content__body"></section>
+      </main>
+    </div>
+
+    <dialog id="tenant-modal" class="modal">
+      <form method="dialog" class="modal__form" id="tenant-form">
+        <h2>Create user</h2>
+        <label class="field">
+          <span class="field__label">Name</span>
+          <input type="text" name="name" required class="field__input" />
+        </label>
+        <label class="field">
+          <span class="field__label">User domain (optional)</span>
+          <input type="text" name="domain" class="field__input" />
+        </label>
+        <menu class="modal__actions">
+          <button value="cancel" class="button button--secondary">Cancel</button>
+          <button value="default" class="button" type="submit">Create</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast"></div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
